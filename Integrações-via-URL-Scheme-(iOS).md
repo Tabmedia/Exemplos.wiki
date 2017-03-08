@@ -7,7 +7,7 @@ Através do recurso URL Scheme do iOS o Tabmedia pode ser aberto de várias mane
 
 `tabmedia://?speciality=CLG`
 <br/>
-
+<br/>
 
 ##Iniciar uma apresentação no modo grade fornecendo os dados de
 um doutor (mais utilizada pelos sistemas de visitação)
@@ -19,7 +19,7 @@ um doutor (mais utilizada pelos sistemas de visitação)
 
 `tabmedia://?speciality=CLG&crm=123456&crmUf=SP&name=nome%20do%20doutor`
 <br/>
-
+<br/>
 
 ##Iniciar uma apresentação no modo grade fornecendo os dados de
 mais de um doutor
@@ -32,7 +32,7 @@ variáveis separadas por “;”, caso contrário a chamada será invalidada
 
 `tabmedia://?speciality=CLG&crm=1234;9876&crmUf=SP;RJ&name=nome%20do%20doutor;nome%20do%20%20outro%20doutor`
 <br/>
-
+<br/>
 
 ##Iniciar uma apresentação a partir dos códigos dos produtos (mais
 utilizada pelos sistemas de visitação)
@@ -44,7 +44,7 @@ crmUf e name para inserir os dados do doutor
 
 `tabmedia://?products=1;2;3;4;5;6;7`
 <br/>
-
+<br/>
 
 ##Abrir uma apresentação a partir do ID, funciona somente se o
 modo catalogo estiver habilitado
@@ -53,24 +53,33 @@ modo catalogo estiver habilitado
 
 `tabmedia://?presentation-id=47536`
 <br/>
-
+<br/>
 
 #Catálogo de produtos
 <br/>
 ##Abrir o catálogo
+
 `tabmedia://?page=presentations-main&menu=catalog`
+
 <br/>
+<br/>
+
 ##Selecionar um produto no catálogo com um menu selecionado (VA, Lâminas ou Arquivos)
 * O id do produto deve ser passado no parâmetro product-id
 * O menu deverá ser passado no extra menu: VA = "va", Lâminas = "leaf", Arquivos = "file"
 `tabmedia://?page=presentations-catalog&product-id=2&menu=va`
 <br/>
+<br/>
 
 #Treinamentos
 <br/>
 ##Abrir módulo de treinamentos
+
 `tabmedia://?page=trainings-main&menu=catalog`
+
 <br/>
+<br/>
+
 ##Selecionar um produto com um menu selecionado (Conteúdos ou Arquivos)
 * O ID do produto deve ser passado no parâmetro product-id
 * Conteúdos = content
@@ -79,10 +88,13 @@ modo catalogo estiver habilitado
 
 `tabmedia://?page=trainings-catalog&product-id=2&menu=content`
 <br/>
+<br/>
+
 ##Abrir um treinamento a partir do id
 * o ID do treinamento deve ser passado no parâmetro presentation-id
 
 `tabmedia://?presentation-id=47536`
+<br/>
 <br/>
 
 #Avaliações / Pesquisas
