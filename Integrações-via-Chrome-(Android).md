@@ -65,10 +65,12 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 * O id da apresentação deve ser passado no extra  presentationId 
 
 
-intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.presentationId=123;end
+`intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.presentationId=123;end`
 
 <br/><br/>
+
 #Catálogo de produtos 
+
 <br/>
 ##Abrir catálogo de produtos
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=presentationsCatalog;end`
@@ -85,12 +87,15 @@ intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=tr
 
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=presentationsCustom;end`
 <br/><br/>
+
 #Treinamentos
+
 <br/>
 ##Abrir módulo de treinamento
 
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=trainingCatalog;end`
 <br/><br/>
+
 ##Selecionar um produto com um menu selecionado (Conteúdos ou Arquivos)
 * O id do produto deve ser passado no parâmetro productId do tipo String
 * O menu deve ser passado no parâmetro menu do tipo String (Conteúdos = content, Arquivos = file)
@@ -106,7 +111,9 @@ intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=tr
 
 
 <br/><br/>
+
 #Avaliações / Pesquisas
+
 <br/>
 ##Abrir uma avaliação / pesquisa a partir do id
 * o ID da avaliação/pesquisa deve ser passada no parâmetro  evaluationId do tipo String
