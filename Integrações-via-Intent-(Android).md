@@ -51,10 +51,16 @@ Base:
 #Catálogo de produtos 
 
 <br/>
+
+##Abrir catálogo
+```java
+intent.putExtra(“page”, “presentationsCatalog”);
+```
+<br/>
 ##Selecionar um produto com um menu selecionado (VA, Lâminas ou Arquivos)
 
 * O id do produto deve ser passado no extra productId
-* O filtro deverá ser passado no extra menu: VA = "va", Lâminas = "leaf", Arquivos = "file"
+* O menu deverá ser passado no extra menu: VA = "va", Lâminas = "leaf", Arquivos = "file"
 
 
 
