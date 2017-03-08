@@ -54,8 +54,8 @@ Abre a lista de apresentações customizadas
 #setDoctor
 Seta informações de um doutor para próxima abertura de uma apresentação.
  
-`Tabmedia.setDoctor(“12345”, “SP”, “Nome do Doutor”);`
-`Tabmedia.openSpeciality("CLG", 1);`
+`Tabmedia.setDoctor(“12345”, “SP”, “Nome do Doutor”);
+Tabmedia.openSpeciality("CLG", 1);`
 
 #getPresentationJson
 Recupera um JSON com informações de doutor, território e dados fornecidos pelo sistema de visitação
