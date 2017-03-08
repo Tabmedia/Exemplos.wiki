@@ -89,3 +89,21 @@ Exemplo de retorno:
 	}
 }
 ```
+Caso exista mais de um doutor setado o JSON será um pouco diferente:
+
+```javascript
+{
+	"doctors": [{
+		"crm": "123456",
+		"crmUf": "SP",
+		"doctorId": 98862,
+		"name": "Nome do doutor"
+	}],
+	 "tabmedia": {
+        "lineId": 35,
+        "name": "Representante 1103",
+        "type": "T",
+        "username": "tab.11003"
+    }
+}
+```
