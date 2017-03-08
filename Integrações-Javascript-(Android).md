@@ -18,27 +18,27 @@ Registra uma string como log durante a apresentação, a função é mais utiliz
 #changePage
 Troca a página da apresentação. O índice começa a partir do 0.
 
-`changePage(index)`
+`changePage(index);`
 
 #goToProductAtIndex
 Troca o produto durante a apresentação no modo grade. O índice começa a partir do 1.
 
-`goToProductAtIndex(index)`
+`goToProductAtIndex(index);`
 
 #openLeaf
 Abre uma lâmina durante a apresentação no modo grade.
 
-`openLeaf(id)`
+`openLeaf(id);`
 
 #openAttachment
 Abre um arquivo durante a apresentação no modo grade.
 
-`openAttachment(id)`
+`openAttachment(id);`
 
 #openCatalog
 Abre o catálogo de produtos
 
-`Tabmedia.openCatalog(null, null)`
+`Tabmedia.openCatalog(null, null);`
 
 #openCatalog(id, menu)
 Abre o catálogo com um produto selecionado e com um filtro específico selecionado (VA, Lâminas ou Arquivos)
@@ -46,27 +46,27 @@ Abre o catálogo com um produto selecionado e com um filtro específico selecion
 * Lâminas = leaf
 * Arquivos = file
 
-`Tabmedia.openCatalog(”id”, “va”)`
+`Tabmedia.openCatalog("id", "va");`
 
 #openGrid
 Abre a grade
 
-`Tabmedia.openGrid()`
+`Tabmedia.openGrid();`
 
 #openSpeciality
 Inicia uma apresentação a partir de uma especialidade e visita
 
-`Tabmedia.openSpeciality(”especialidade”, visita)`
+`Tabmedia.openSpeciality("especialidade", visita);`
 
 #openCustom
 Abre a lista de apresentações customizadas
 
-`Tabmedia.openCustom()`
+`Tabmedia.openCustom();`
 
 #setDoctor
 Seta informações de um doutor para próxima abertura de uma apresentação.
  
-`Tabmedia.setDoctor(“12345”, “SP”, “Nome do Doutor”);` <br/>
+`Tabmedia.setDoctor("12345", "SP", "Nome do Doutor");` <br/>
 `Tabmedia.openSpeciality("CLG", 1);`
 
 #getPresentationJson
