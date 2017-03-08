@@ -9,8 +9,7 @@ Através do recurso URL Scheme do iOS o Tabmedia pode ser aberto de várias mane
 <br/>
 <br/>
 
-##Iniciar uma apresentação no modo grade fornecendo os dados de
-um doutor (mais utilizada pelos sistemas de visitação)
+##Iniciar uma apresentação no modo grade fornecendo os dados de um doutor (mais utilizada pelos sistemas de visitação)
 
 * A especialidade deve ser passada no parâmetro speciality
 * O crm deve ser passado no parâmetro crm
@@ -21,8 +20,7 @@ um doutor (mais utilizada pelos sistemas de visitação)
 <br/>
 <br/>
 
-##Iniciar uma apresentação no modo grade fornecendo os dados de
-mais de um doutor
+##Iniciar uma apresentação no modo grade fornecendo os dados de mais de um doutor
 
 * As regras dos parâmetros são iguais a chamada anterior
 * “;” deve ser utilizado em todos os parâmetros para separar os dados
@@ -34,8 +32,7 @@ variáveis separadas por “;”, caso contrário a chamada será invalidada
 <br/>
 <br/>
 
-##Iniciar uma apresentação a partir dos códigos dos produtos (mais
-utilizada pelos sistemas de visitação)
+##Iniciar uma apresentação a partir dos códigos dos produtos (mais utilizada pelos sistemas de visitação)
 
 * Os códigos dos produtos devem ser passados no parâmetro products
 separados por “;”
@@ -46,8 +43,7 @@ crmUf e name para inserir os dados do doutor
 <br/>
 <br/>
 
-##Abrir uma apresentação a partir do ID, funciona somente se o
-modo catalogo estiver habilitado
+##Abrir uma apresentação a partir do ID, funciona somente se o modo catalogo estiver habilitado
 
 * O id da apresentação deve ser passado no parâmetro presentation-id
 
