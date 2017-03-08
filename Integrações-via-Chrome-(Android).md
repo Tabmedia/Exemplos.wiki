@@ -116,7 +116,7 @@ intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=tr
 
 <br/>
 ##Abrir uma avaliação / pesquisa a partir do id
-* o ID da avaliação/pesquisa deve ser passada no parâmetro  evaluationId do tipo String
+* O id da avaliação ou pesquisa deve ser passada no parâmetro evaluationId do tipo String
 
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.evaluationId=123;end`
 <br/><br/>
