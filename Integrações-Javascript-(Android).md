@@ -1,3 +1,15 @@
+* [logMessage](#logmessage)
+* [changePage](#changepage)
+* [goToProductAtIndex](#gotoproductatindex)
+* [openLeaf](#openleaf)
+* [openAttachment](#openattachment)
+* [openCatalog](#opencatalog)
+* [openGrid](#opengrid)
+* [openSpeciality](#openspeciality)
+* [openCustom](#opencustom)
+* [setDoctor](#setdoctor)
+* [getPresentationJson](#getpresentationjson)
+
 #logMessage
 Registra uma string como log durante a apresentação, a função é mais utilizada para saber que ocorreram eventos durante uma apresentação, como um clique de um botão.
 
