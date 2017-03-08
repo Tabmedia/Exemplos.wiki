@@ -29,8 +29,11 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 * Long => l
 * Short => s
 <br/><br/>
+
 #Apresentações
+
 <br/>
+
 ##Iniciar uma apresentação no modo grade
 * A especialidade deve ser passada no parâmetro specialityName do tipo String
 
