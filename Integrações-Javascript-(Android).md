@@ -1,37 +1,40 @@
-#Registrar log html#
+#logMessage
+Registra uma string como log durante a apresentação, a função é mais utilizada para saber que ocorreram eventos durante uma apresentação, como um clique de um botão.
 
 `logMessage(message);`
 
-
-#Trocar de página
-**index começa a partir do 0**
+#changePage
+Troca a página da apresentação. O índice começa a partir do 0.
 
 `changePage(index)`
 
-#Trocar de produto no modo grade
-**index começa a partir do 1**
+#goToProductAtIndex
+Troca o produto durante a apresentação no modo grade. O índice começa a partir do 1.
 
 `goToProductAtIndex(index)`
 
-#Abrir lâmina no modo grade
+#openLeaf
+Abre uma lâmina durante a apresentação no modo grade.
 
-`openLeaf(idlâmina)`
+`openLeaf(id)`
 
-#Abrir arquivo no modo grade
+#openAttachment
+Abre um arquivo durante a apresentação no modo grade.
 
-`openAttachment(idarquivo)`
+`openAttachment(id)`
 
-#Abrir catálogo de produtos
+#openCatalog
+Abre o catálogo de produtos
 
 `Tabmedia.openCatalog(null, null)`
 
-#Abrir catálogo com produto selecionado e com um filtro específico selecionado (VA, Lâminas ou Arquivos)
+#openCatalog(id, menu)
+Abre o catálogo com um produto selecionado e com um filtro específico selecionado (VA, Lâminas ou Arquivos)
+* VA = va
+* Lâminas = leaf
+* Arquivos = file
 
-*VA = va
-*Lâminas = leaf
-*Arquivos = file
-
-`Tabmedia.openCatalog(”idproduto”, “va”)`
+`Tabmedia.openCatalog(”id”, “va”)`
 
 #Abrir grade
 `Tabmedia.openGrid()`
