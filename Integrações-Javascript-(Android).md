@@ -72,7 +72,13 @@ Seta informações de um doutor para próxima abertura de uma apresentação.
 #getPresentationJson
 Recupera um JSON com informações de doutor, território e dados fornecidos pelo sistema de visitação
 
-`Tabmedia.getPresentationJson(); `
+
+```javascript
+var json = Tabmedia.getPresentationJson();
+var jsonObj = JSON.parse(json);
+
+console.log(jsonObj.tabmedia.name);
+```
 
 Exemplo de retorno:
 ```javascript
