@@ -51,7 +51,7 @@ intent.putExtra("presentationId", “123”);
 #Catalogo de produtos 
 
 ```java
-	intent.putExtra(“page”, “presentationsCatalog”);
+intent.putExtra(“page”, “presentationsCatalog”);
 ```
 
 ##Selecionar um produto com um menu selecionado (VA, Lâminas ou Arquivos)
@@ -73,38 +73,39 @@ intent.putExtra("presentationId", “123”);
 intent.putExtra(“page”, “presentationsCustom”);
 ```
 
-Treinamentos
+#Treinamentos
 
-Abrir módulo de treinamento
-Exemplo: 
+##Abrir módulo de treinamento
+
+```java
 	intent.putExtra(“page”,“trainingCatalog”);
+```
 
-Selecionar o produto X e abrir menu de conteúdos
+##Selecionar um produto com um menu selecionado (Conteúdos ou Arquivos)
+* o id do produto deve ser passado no extra productId
+* Conteúdos = content
+* Arquivos = file
 
-Exemplo: 
+```java
 	intent.putExtra(“page”,“trainingCatalog”);
 	intent.putExtra(“menu”, “content”);
 	intent.putExtra(“productId”, “123”);
-* o ID do produto deve ser passado no extra productId
+```
 
-Selecionar o produto X e abrir menu de arquivos
+##Abrir um treinamento a partir do id
+* O id do treinamento deve ser passado no extra presentationId
 
-Exemplo: 
-	intent.putExtra(“page”,“trainingCatalog”);
-	intent.putExtra(“menu”, “file”);
-	intent.putExtra(“productId”, “123”);
-* o ID do produto deve ser passado no extra productId
-Abrir um treinamento a partir do ID 
-
-Exemplo: 
+```java 
 	intent.putExtra(“presentationId”,“123”);
-* o ID do treinamento deve ser passado no extra presentationId
+```
 
 
-Avaliações / Pesquisas
+#Avaliações / Pesquisas
 
-Abrir uma avaliação / pesquisa a partir do ID
-
-Exemplo: 
-	intent.putExtra(“evaluationId”,“123”);
+##Abrir uma avaliação ou pesquisa a partir do id
 * o ID da avaliação/pesquisa deve ser passado no extra evaluationId
+
+```java 
+	intent.putExtra(“evaluationId”,“123”);
+```
+
