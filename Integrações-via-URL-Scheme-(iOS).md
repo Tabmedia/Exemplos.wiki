@@ -1,0 +1,95 @@
+Através do recurso URL Scheme do iOS o Tabmedia pode ser aberto de várias maneiras, executando funcionalidades diversas.
+<br/>
+#Apresentações
+<br/>
+##Iniciar uma apresentação no modo grade
+* A especialidade deve ser passada no parâmetro speciality
+
+`tabmedia://?speciality=CLG`
+<br/>
+
+
+##Iniciar uma apresentação no modo grade fornecendo os dados de
+um doutor (mais utilizada pelos sistemas de visitação)
+
+* A especialidade deve ser passada no parâmetro speciality
+* O crm deve ser passado no parâmetro crm
+* O crm uf deve ser passado no parâmetro crmUf
+* O nome do doutor deve ser passado no parâmetro name
+
+`tabmedia://?speciality=CLG&crm=123456&crmUf=SP&name=nome%20do%20doutor`
+<br/>
+
+
+##Iniciar uma apresentação no modo grade fornecendo os dados de
+mais de um doutor
+
+* As regras dos parâmetros são iguais a chamada anterior
+* “;” deve ser utilizado em todos os parâmetros para separar os dados
+dos doutores
+* Os parametros crm, crmUf e name devem ter a mesma quantidade de
+variáveis separadas por “;”, caso contrário a chamada será invalidada
+
+`tabmedia://?speciality=CLG&crm=1234;9876&crmUf=SP;RJ&name=nome%20do%20doutor;nome%20do%20%20outro%20doutor`
+<br/>
+
+
+##Iniciar uma apresentação a partir dos códigos dos produtos (mais
+utilizada pelos sistemas de visitação)
+
+* Os códigos dos produtos devem ser passados no parâmetro products
+separados por “;”
+* Assim como o exemplo acima é possível utilizar os parâmetros crm,
+crmUf e name para inserir os dados do doutor
+
+`tabmedia://?products=1;2;3;4;5;6;7`
+<br/>
+
+
+##Abrir uma apresentação a partir do ID, funciona somente se o
+modo catalogo estiver habilitado
+
+* O id da apresentação deve ser passado no parâmetro presentation-id
+
+`tabmedia://?presentation-id=47536`
+<br/>
+
+
+#Catálogo de produtos
+<br/>
+##Abrir o catálogo
+`tabmedia://?page=presentations-main&menu=catalog`
+<br/>
+##Selecionar um produto no catálogo com um menu selecionado (VA, Lâminas ou Arquivos)
+* O id do produto deve ser passado no parâmetro product-id
+* O menu deverá ser passado no extra menu: VA = "va", Lâminas = "leaf", Arquivos = "file"
+`tabmedia://?page=presentations-catalog&product-id=2&menu=va`
+<br/>
+
+#Treinamentos
+<br/>
+##Abrir módulo de treinamentos
+`tabmedia://?page=trainings-main&menu=catalog`
+<br/>
+##Selecionar um produto com um menu selecionado (Conteúdos ou Arquivos)
+* O ID do produto deve ser passado no parâmetro product-id
+* Conteúdos = content
+* Arquivos = file
+
+
+`tabmedia://?page=trainings-catalog&product-id=2&menu=content`
+<br/>
+##Abrir um treinamento a partir do id
+* o ID do treinamento deve ser passado no parâmetro presentation-id
+
+`tabmedia://?presentation-id=47536`
+<br/>
+
+#Avaliações / Pesquisas
+<br/>
+##Abrir uma avaliação ou pesquisa a partir do id
+* o ID da avaliação / pesquisa deve ser passado no parâmetro
+evaluation-id
+
+`tabmedia://?evaluation-id=3247`
+<br/>
