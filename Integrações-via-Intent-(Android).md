@@ -82,7 +82,7 @@ intent.putExtra("page", "presentationsCustom");
 ```
 
 ##Selecionar um produto com um menu selecionado (Conteúdos ou Arquivos)
-* o id do produto deve ser passado no extra productId
+* O id do produto deve ser passado no extra productId
 * Conteúdos = content
 * Arquivos = file
 
