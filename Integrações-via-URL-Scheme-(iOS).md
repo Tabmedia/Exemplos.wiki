@@ -81,7 +81,7 @@ modo catalogo estiver habilitado
 <br/>
 
 ##Selecionar um produto com um menu selecionado (Conteúdos ou Arquivos)
-* O ID do produto deve ser passado no parâmetro product-id
+* O id do produto deve ser passado no parâmetro product-id
 * Conteúdos = content
 * Arquivos = file
 
@@ -91,7 +91,7 @@ modo catalogo estiver habilitado
 <br/>
 
 ##Abrir um treinamento a partir do id
-* o ID do treinamento deve ser passado no parâmetro presentation-id
+* O id do treinamento deve ser passado no parâmetro presentation-id
 
 `tabmedia://?presentation-id=47536`
 <br/>
@@ -100,7 +100,7 @@ modo catalogo estiver habilitado
 #Avaliações / Pesquisas
 <br/>
 ##Abrir uma avaliação ou pesquisa a partir do id
-* o ID da avaliação / pesquisa deve ser passado no parâmetro
+* O id da avaliação / pesquisa deve ser passado no parâmetro
 evaluation-id
 
 `tabmedia://?evaluation-id=3247`
