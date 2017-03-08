@@ -44,14 +44,14 @@ Base:
 * O id da apresentação deve ser passado no extra  presentationId
 
 ```java
-intent.putExtra("presentationId", “123”);
+    intent.putExtra("presentationId", "123");
 ```	
  
 
-#Catalogo de produtos 
+#Catálogo de produtos 
 
 ```java
-intent.putExtra(“page”, “presentationsCatalog”);
+    intent.putExtra("page", "presentationsCatalog");
 ```
 
 ##Selecionar um produto com um menu selecionado (VA, Lâminas ou Arquivos)
@@ -62,15 +62,15 @@ intent.putExtra(“page”, “presentationsCatalog”);
 
 
 ```java
-	intent.putExtra(“page”, “presentationsCatalog”);
-	intent.putExtra(“menu”, “va”);
-	intent.putExtra(“productId”, “123”);
+	intent.putExtra("page", "presentationsCatalog");
+	intent.putExtra("menu", "va");
+	intent.putExtra("productId", "123");
 ```
 
 ##Abrir menu de apresentações customizadas
 
 ```java
-intent.putExtra(“page”, “presentationsCustom”);
+intent.putExtra("page", "presentationsCustom");
 ```
 
 #Treinamentos
@@ -78,7 +78,7 @@ intent.putExtra(“page”, “presentationsCustom”);
 ##Abrir módulo de treinamento
 
 ```java
-	intent.putExtra(“page”,“trainingCatalog”);
+	intent.putExtra("page","trainingCatalog");
 ```
 
 ##Selecionar um produto com um menu selecionado (Conteúdos ou Arquivos)
@@ -87,16 +87,16 @@ intent.putExtra(“page”, “presentationsCustom”);
 * Arquivos = file
 
 ```java
-	intent.putExtra(“page”,“trainingCatalog”);
-	intent.putExtra(“menu”, “content”);
-	intent.putExtra(“productId”, “123”);
+	intent.putExtra("page","trainingCatalog");
+	intent.putExtra("menu", "content");
+	intent.putExtra("productId", "123");
 ```
 
 ##Abrir um treinamento a partir do id
 * O id do treinamento deve ser passado no extra presentationId
 
 ```java 
-	intent.putExtra(“presentationId”,“123”);
+	intent.putExtra("presentationId","123");
 ```
 
 
@@ -106,6 +106,6 @@ intent.putExtra(“page”, “presentationsCustom”);
 * o ID da avaliação/pesquisa deve ser passado no extra evaluationId
 
 ```java 
-	intent.putExtra(“evaluationId”,“123”);
+	intent.putExtra("evaluationId","123");
 ```
 
