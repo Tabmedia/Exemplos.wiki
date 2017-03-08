@@ -1,5 +1,6 @@
 * [logMessage](#logmessage)
 * [changePage](#changepage)
+* [changePageByClientCode](#changepagebyclientcode)
 * [goToProductAtIndex](#gotoproductatindex)
 * [openLeaf](#openleaf)
 * [openAttachment](#openattachment)
@@ -14,6 +15,14 @@ Registra uma string como log durante a apresentação, a função é mais utiliz
 Troca a página da apresentação. O índice começa a partir do 0.
 
 `changePage(index);`
+
+#changePageByClientCode
+Trocar de página, utilizando o código da página
+* O código deve ser o mesmo utilizado durante o upload dos slides
+
+`changePageByClientCode('codigo');`
+
+
 
 #goToProductAtIndex
 Troca o produto durante a apresentação no modo grade. O índice começa a partir do 1.
