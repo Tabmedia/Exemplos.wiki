@@ -8,15 +8,15 @@ Base:
 	/*extras*/
 	sendBroadcast(intent);
 ```
-
+<br/>
 #Apresentações
-
+<br/>
 ##Iniciar uma apresentação no modo grade
 
 ```java
 	intent.putExtra("specialityName", “Especialidade”);
 ```
-
+<br/>
 
 ##Iniciar uma apresentação no modo grade fornecendo os dados de um doutor (mais utilizada pelos sistemas de visitação) 
 * A especialidade deve ser passada no extra specialityName 
@@ -30,7 +30,7 @@ Base:
 	intent.putExtra("crmUF", "SP");
 	intent.putExtra("name", "João");
 ```
-
+<br/>
 ##Iniciar uma apresentação a partir dos códigos dos produtos (mais utilizada pelos sistemas de visitação)
 * Os códigos dos produtos devem ser passados no extra products separados por “;” 
 
@@ -38,7 +38,7 @@ Base:
 	Intent.putExtra("products", “12;1;567;34”);
 ```
 
-
+<br/>
 ##Abrir uma apresentação a partir do id 
 * Funciona somente se o modo catálogo estiver habilitado
 * O id da apresentação deve ser passado no extra  presentationId
@@ -47,13 +47,10 @@ Base:
     intent.putExtra("presentationId", "123");
 ```	
  
-
+<br/>
 #Catálogo de produtos 
 
-```java
-    intent.putExtra("page", "presentationsCatalog");
-```
-
+<br/>
 ##Selecionar um produto com um menu selecionado (VA, Lâminas ou Arquivos)
 
 * O id do produto deve ser passado no extra productId
@@ -66,21 +63,21 @@ Base:
 	intent.putExtra("menu", "va");
 	intent.putExtra("productId", "123");
 ```
-
+<br/>
 ##Abrir menu de apresentações customizadas
 
 ```java
 intent.putExtra("page", "presentationsCustom");
 ```
-
+<br/>
 #Treinamentos
-
+<br/>
 ##Abrir módulo de treinamento
 
 ```java
 	intent.putExtra("page","trainingCatalog");
 ```
-
+<br/>
 ##Selecionar um produto com um menu selecionado (Conteúdos ou Arquivos)
 * O id do produto deve ser passado no extra productId
 * Conteúdos = content
@@ -91,21 +88,21 @@ intent.putExtra("page", "presentationsCustom");
 	intent.putExtra("menu", "content");
 	intent.putExtra("productId", "123");
 ```
-
+<br/>
 ##Abrir um treinamento a partir do id
 * O id do treinamento deve ser passado no extra presentationId
 
 ```java 
 	intent.putExtra("presentationId","123");
 ```
-
+<br/>
 
 #Avaliações / Pesquisas
-
+<br/>
 ##Abrir uma avaliação ou pesquisa a partir do id
 * o ID da avaliação/pesquisa deve ser passado no extra evaluationId
 
 ```java 
 	intent.putExtra("evaluationId","123");
 ```
-
+<br/>
