@@ -1,8 +1,9 @@
-Requisitos:  
+##Requisitos:  
 * Google Chrome Android
 * Tabmedia v3.6.0+
 <br/>
-##Link base utlilizado:
+
+##Link base utlilizado
 
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;end`
 
