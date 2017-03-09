@@ -57,16 +57,14 @@ Base:
 intent.putExtra(“page”, “presentationsCatalog”);
 ```
 <br/>
-##Selecionar um produto com um menu selecionado (VA, Lâminas ou Arquivos)
+##Selecionar um produto
 
 * O id do produto deve ser passado no extra productId
-* O menu deverá ser passado no extra menu: VA = "va", Lâminas = "leaf", Arquivos = "file"
 
 
 
 ```java
 	intent.putExtra("page", "presentationsCatalog");
-	intent.putExtra("menu", "va");
 	intent.putExtra("productId", "123");
 ```
 <br/>
@@ -84,14 +82,13 @@ intent.putExtra("page", "presentationsCustom");
 	intent.putExtra("page","trainingCatalog");
 ```
 <br/>
-##Selecionar um produto com um menu selecionado (Conteúdos ou Arquivos)
+##Selecionar um produto
 * O id do produto deve ser passado no extra productId
 * Conteúdos = content
 * Arquivos = file
 
 ```java
 	intent.putExtra("page","trainingCatalog");
-	intent.putExtra("menu", "content");
 	intent.putExtra("productId", "123");
 ```
 <br/>
