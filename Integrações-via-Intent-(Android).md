@@ -14,7 +14,7 @@ Base:
 ##Iniciar uma apresentação no modo grade
 
 ```java
-	intent.putExtra("specialityName", “Especialidade”);
+	intent.putExtra("specialityName", "Especialidade");
 ```
 <br/>
 
@@ -25,7 +25,7 @@ Base:
 * O nome do doutor deve ser passado no extra name 
 
 ```java
-	intent.putExtra("specialityName", “CLG”);
+	intent.putExtra("specialityName", "CLG");
 	intent.putExtra("crm", "12345");
 	intent.putExtra("crmUF", "SP");
 	intent.putExtra("name", "João");
@@ -35,7 +35,7 @@ Base:
 * Os códigos dos produtos devem ser passados no extra products separados por “;” 
 
 ```java
-	Intent.putExtra("products", “12;1;567;34”);
+	Intent.putExtra("products", "12;1;567;34");
 ```
 
 <br/>
@@ -54,7 +54,7 @@ Base:
 
 ##Abrir catálogo
 ```java
-intent.putExtra(“page”, “presentationsCatalog”);
+intent.putExtra("page", "presentationsCatalog");
 ```
 <br/>
 ##Selecionar um produto
