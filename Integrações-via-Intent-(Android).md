@@ -9,6 +9,10 @@ Base:
 	sendBroadcast(intent);
 ```
 <br/>
+#Aplicação de exemplo
+[https://github.com/Tabmedia/Exemplos/tree/master/integra%C3%A7%C3%A3o/intent](https://github.com/Tabmedia/Exemplos/tree/master/integra%C3%A7%C3%A3o/intent)
+<br/>
+<br/>
 #Apresentações
 <br/>
 ##Iniciar uma apresentação no modo grade
@@ -31,6 +35,19 @@ Base:
 	intent.putExtra("name", "João");
 ```
 <br/>
+
+##Iniciar uma apresentação no modo grade fornecendo os dados de mais de um doutor
+* As regras dos parâmetros são iguais a chamada anterior porém utilizando um array de strings
+* Os parametros crm, crmUf e name devem ter a mesma quantidade de itens, caso contrário a chamada será invalidada
+
+```java
+	intent.putExtra("specialityName", new String[]{"CLG", "ORT"});
+	intent.putExtra("crm", new String[]{"12345", "6789"});
+	intent.putExtra("crmUF", new String[]{"SP", "RJ"});
+	intent.putExtra("name", new String[]{"João", "José"});
+```
+<br/>
+
 ##Iniciar uma apresentação a partir dos códigos dos produtos (mais utilizada pelos sistemas de visitação)
 * Os códigos dos produtos devem ser passados no extra products separados por “;” 
 
