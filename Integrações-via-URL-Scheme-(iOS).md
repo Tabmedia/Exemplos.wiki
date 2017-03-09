@@ -43,7 +43,7 @@ crmUf e name para inserir os dados do doutor
 <br/>
 <br/>
 
-##Abrir uma apresentação a partir do ID, funciona somente se o modo catalogo estiver habilitado
+##Abrir uma apresentação a partir do id, funciona somente se o modo catalogo estiver habilitado
 
 * O id da apresentação deve ser passado no parâmetro presentation-id
 
@@ -76,7 +76,7 @@ crmUf e name para inserir os dados do doutor
 <br/>
 <br/>
 
-##Selecionar um produto com um menu selecionado (Conteúdos ou Arquivos)
+##Selecionar um produto
 * O id do produto deve ser passado no parâmetro product-id
 
 
