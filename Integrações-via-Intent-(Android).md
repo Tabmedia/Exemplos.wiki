@@ -101,7 +101,7 @@ intent.putExtra("page", "presentationsCustom");
 #Avaliações / Pesquisas
 <br/>
 ##Abrir uma avaliação ou pesquisa a partir do id
-* o ID da avaliação/pesquisa deve ser passado no extra evaluationId
+* O id da avaliação/pesquisa deve ser passado no extra evaluationId
 
 ```java 
 	intent.putExtra("evaluationId","123");
