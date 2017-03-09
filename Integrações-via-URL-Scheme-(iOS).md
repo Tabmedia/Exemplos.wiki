@@ -94,9 +94,8 @@ crmUf e name para inserir os dados do doutor
 #Avaliações / Pesquisas
 <br/>
 ##Abrir uma avaliação ou pesquisa a partir do id
-* O id da avaliação / pesquisa deve ser passado no parâmetro
+* O id da avaliação / pesquisa deve ser passado no parâmetro evaluation-id
 * Só funciona a partir de uma apresentação
-evaluation-id
 
 `tabmedia://?evaluation-id=3247`
 <br/>
