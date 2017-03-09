@@ -77,7 +77,6 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 
 
 * o id do produto deve ser passado no parâmetro productId do tipo String
-* O menu deverá ser passado no parâmetro menu do tipo String : VA = "va", Lâminas = "leaf", Arquivos = "file"
 
 intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=presentationsCatalog;S.menu=va;S.productId=123;end
 <br/><br/>
@@ -96,9 +95,8 @@ intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=tr
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=trainingCatalog;end`
 <br/><br/>
 
-##Selecionar um produto com um menu selecionado (Conteúdos ou Arquivos)
+##Selecionar um produto
 * O id do produto deve ser passado no parâmetro productId do tipo String
-* O menu deve ser passado no parâmetro menu do tipo String (Conteúdos = content, Arquivos = file)
 
  
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=trainingCatalog;S.menu=content;S.productId=123;end`
