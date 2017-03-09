@@ -60,9 +60,9 @@ crmUf e name para inserir os dados do doutor
 <br/>
 <br/>
 
-##Selecionar um produto no catálogo com um menu selecionado (VA, Lâminas ou Arquivos)
+##Selecionar um produto no catálogo
 * O id do produto deve ser passado no parâmetro product-id
-* O menu deverá ser passado no extra menu: VA = "va", Lâminas = "leaf", Arquivos = "file"
+
 `tabmedia://?page=presentations-catalog&product-id=2&menu=va`
 <br/>
 <br/>
@@ -78,8 +78,6 @@ crmUf e name para inserir os dados do doutor
 
 ##Selecionar um produto com um menu selecionado (Conteúdos ou Arquivos)
 * O id do produto deve ser passado no parâmetro product-id
-* Conteúdos = content
-* Arquivos = file
 
 
 `tabmedia://?page=trainings-catalog&product-id=2&menu=content`
