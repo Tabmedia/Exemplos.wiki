@@ -43,8 +43,9 @@ crmUf e name para inserir os dados do doutor
 <br/>
 <br/>
 
-##Abrir uma apresentação a partir do id, funciona somente se o modo catalogo estiver habilitado
+##Abrir uma apresentação a partir do id
 
+* Funciona somente se o modo catálogo estiver habilitado
 * O id da apresentação deve ser passado no parâmetro presentation-id
 
 `tabmedia://?presentation-id=47536`
