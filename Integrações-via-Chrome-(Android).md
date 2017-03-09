@@ -74,11 +74,11 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 <br/>
 ##Abrir catálogo de produtos
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=presentationsCatalog;end`
-
-
+<br/><br/>
+##Selecionar um produto
 * o id do produto deve ser passado no parâmetro productId do tipo String
 
-intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=presentationsCatalog;S.menu=va;S.productId=123;end
+`intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=presentationsCatalog;S.menu=va;S.productId=123;end`
 <br/><br/>
 
 
