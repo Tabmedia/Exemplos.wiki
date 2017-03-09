@@ -84,8 +84,6 @@ intent.putExtra("page", "presentationsCustom");
 <br/>
 ##Selecionar um produto
 * O id do produto deve ser passado no extra productId
-* Conteúdos = content
-* Arquivos = file
 
 ```java
 	intent.putExtra("page","trainingCatalog");
