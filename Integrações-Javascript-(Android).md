@@ -41,10 +41,7 @@ Abre o catálogo de produtos
 `Tabmedia.openCatalog(null, null);`
 
 #openCatalog(id, menu)
-Abre o catálogo com um produto selecionado e com um filtro específico selecionado (VA, Lâminas ou Arquivos)
-* VA = va
-* Lâminas = leaf
-* Arquivos = file
+Abre o catálogo com um produto selecionado
 
 `Tabmedia.openCatalog("id", "va");`
 
