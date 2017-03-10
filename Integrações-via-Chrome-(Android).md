@@ -77,7 +77,9 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 <br/><br/>
 ##Selecionar um produto e um menu
 * O id do produto deve ser passado no parâmetro productId do tipo String
-* O menu deve ser passado no parâmetro menu do tipo String (VA = va, Conteúdo = content)
+* O menu deve ser passado no parâmetro menu do tipo String 
+* Menu VA = va
+* Menu Conteúdo = content
 
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=presentationsCatalog;S.menu=va;S.productId=123;end`
 <br/><br/>
