@@ -41,7 +41,10 @@ Abre o catálogo de produtos
 `Tabmedia.openCatalog(null, null);`
 
 #openCatalog(id, menu)
-Abre o catálogo com um produto selecionado
+Abre o catálogo com um produto e um menu selecionado (VAs ou Conteúdos)
+
+* VAs = va
+* Conteúdos = content
 
 `Tabmedia.openCatalog("id", "va");`
 
