@@ -61,10 +61,20 @@ crmUf e name para inserir os dados do doutor
 <br/>
 <br/>
 
-##Selecionar um produto
+##Selecionar um produto e abrir na categoria VA
 * O id do produto deve ser passado no parâmetro product-id
 
 `tabmedia://?page=presentations-catalog&product-id=2&menu=va`
+<br/>
+<br/>
+
+<br/>
+<br/>
+
+##Selecionar um produto e abrir na categoria Conteúdos
+* O id do produto deve ser passado no parâmetro product-id
+
+`tabmedia://?page=presentations-catalog&product-id=2&menu=content`
 <br/>
 <br/>
 
