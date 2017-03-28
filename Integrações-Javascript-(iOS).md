@@ -6,17 +6,17 @@
 * [openAttachment](#openattachment)
 * [getJSON](#getjson)
 
-#logMessage
+# logMessage
 Registra uma string como log durante a apresentação, a função é mais utilizada para saber que ocorreram eventos durante uma apresentação, como um clique de um botão.
 
 `logMessage(message);`
 
-#changePage
+# changePage
 Troca a página da apresentação. O índice começa a partir do 0.
 
 `changePage(index);`
 
-#changePageByClientCode
+# changePageByClientCode
 Trocar de página, utilizando o código da página
 * O código deve ser o mesmo utilizado durante o upload dos slides
 
@@ -24,23 +24,23 @@ Trocar de página, utilizando o código da página
 
 
 
-#goToProductAtIndex
+# goToProductAtIndex
 Troca o produto durante a apresentação no modo grade. O índice começa a partir do 1.
 
 `goToProductAtIndex(index);`
 
-#openLeaf
+# openLeaf
 Abre uma lâmina durante a apresentação no modo grade.
 
 `openLeaf(id);`
 
-#openAttachment
+# openAttachment
 Abre um arquivo durante a apresentação no modo grade.
 
 `openAttachment(id);`
 
 
-#getJSON
+# getJSON
 Recupera um JSON com informações de doutor, território e dados fornecidos pelo sistema de visitação
 
 * Necessário implementar a função getPresentationJson(json) pois ela será chamada pelo aplicativo
