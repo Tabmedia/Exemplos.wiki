@@ -10,22 +10,22 @@
 * [setDoctor](#setdoctor)
 * [getPresentationJson](#getpresentationjson)
 
-#logMessage
+# logMessage
 Registra uma string como log durante a apresentação, a função é mais utilizada para saber que ocorreram eventos durante uma apresentação, como um clique de um botão.
 
 `logMessage(message);`
 
-#changePage
+# changePage
 Troca a página da apresentação. O índice começa a partir do 0.
 
 `changePage(index);`
 
-#goToProductAtIndex
+# goToProductAtIndex
 Troca o produto durante a apresentação no modo grade. O índice começa a partir do 1.
 
 `goToProductAtIndex(index);`
 
-#openLeaf
+# openLeaf
 Abre uma lâmina durante a apresentação no modo grade.
 
 `openLeaf(id);`
@@ -40,7 +40,7 @@ Abre o catálogo de produtos
 
 `Tabmedia.openCatalog(null, null);`
 
-#openCatalog(id, menu)
+# openCatalog(id, menu)
 Abre o catálogo com um produto e um menu(VA ou Conteúdo) selecionado 
 
 * VA = va
@@ -48,28 +48,28 @@ Abre o catálogo com um produto e um menu(VA ou Conteúdo) selecionado
 
 `Tabmedia.openCatalog("id", "va");`
 
-#openGrid
+# openGrid
 Abre a grade
 
 `Tabmedia.openGrid();`
 
-#openSpeciality
+# openSpeciality
 Inicia uma apresentação a partir de uma especialidade e visita
 
 `Tabmedia.openSpeciality("especialidade", visita);`
 
-#openCustom
+# openCustom
 Abre a lista de apresentações customizadas
 
 `Tabmedia.openCustom();`
 
-#setDoctor
+# setDoctor
 Seta informações de um doutor para próxima abertura de uma apresentação.
  
 `Tabmedia.setDoctor("12345", "SP", "Nome do Doutor");` <br/>
 `Tabmedia.openSpeciality("CLG", 1);`
 
-#getPresentationJson
+# getPresentationJson
 Recupera um JSON com informações de doutor, território e dados fornecidos pelo sistema de visitação
 
 
