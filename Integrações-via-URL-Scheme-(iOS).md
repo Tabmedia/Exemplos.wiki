@@ -1,15 +1,19 @@
 Através do recurso URL Scheme do iOS o Tabmedia pode ser aberto de várias maneiras, executando funcionalidades diversas.
 <br/>
-#Apresentações
+
+# Apresentações
+
 <br/>
-##Iniciar uma apresentação no modo grade
+
+## Iniciar uma apresentação no modo grade
+
 * A especialidade deve ser passada no parâmetro speciality
 
 `tabmedia://?speciality=CLG`
 <br/>
 <br/>
 
-##Iniciar uma apresentação no modo grade fornecendo os dados de um doutor (mais utilizada pelos sistemas de visitação)
+## Iniciar uma apresentação no modo grade fornecendo os dados de um doutor (mais utilizada pelos sistemas de visitação)
 
 * A especialidade deve ser passada no parâmetro speciality
 * O crm deve ser passado no parâmetro crm
@@ -20,7 +24,7 @@ Através do recurso URL Scheme do iOS o Tabmedia pode ser aberto de várias mane
 <br/>
 <br/>
 
-##Iniciar uma apresentação no modo grade fornecendo os dados de mais de um doutor
+## Iniciar uma apresentação no modo grade fornecendo os dados de mais de um doutor
 
 * As regras dos parâmetros são iguais a chamada anterior
 * “;” deve ser utilizado em todos os parâmetros para separar os dados
@@ -32,7 +36,7 @@ variáveis separadas por “;”, caso contrário a chamada será invalidada
 <br/>
 <br/>
 
-##Iniciar uma apresentação a partir dos códigos dos produtos (mais utilizada pelos sistemas de visitação)
+## Iniciar uma apresentação a partir dos códigos dos produtos (mais utilizada pelos sistemas de visitação)
 
 * Os códigos dos produtos devem ser passados no parâmetro products
 separados por “;”
@@ -43,7 +47,7 @@ crmUf e name para inserir os dados do doutor
 <br/>
 <br/>
 
-##Abrir uma apresentação a partir do id
+## Abrir uma apresentação a partir do id
 
 * Funciona somente se o modo catálogo estiver habilitado
 * O id da apresentação deve ser passado no parâmetro presentation-id
@@ -52,16 +56,19 @@ crmUf e name para inserir os dados do doutor
 <br/>
 <br/>
 
-#Catálogo de produtos
+# Catálogo de produtos
+
 <br/>
-##Abrir o catálogo
+
+## Abrir o catálogo
 
 `tabmedia://?page=presentations-main&menu=catalog`
 
 <br/>
 <br/>
 
-##Selecionar um produto e abrir na categoria VA
+## Selecionar um produto e abrir na categoria VA
+
 * O id do produto deve ser passado no parâmetro product-id
 
 `tabmedia://?page=presentations-catalog&product-id=2&menu=va`
@@ -71,23 +78,27 @@ crmUf e name para inserir os dados do doutor
 <br/>
 <br/>
 
-##Selecionar um produto e abrir na categoria Conteúdos
+## Selecionar um produto e abrir na categoria Conteúdos
+
 * O id do produto deve ser passado no parâmetro product-id
 
 `tabmedia://?page=presentations-catalog&product-id=2&menu=content`
 <br/>
 <br/>
 
-#Treinamentos
+# Treinamentos
+
 <br/>
-##Abrir módulo de treinamentos
+
+## Abrir módulo de treinamentos
 
 `tabmedia://?page=trainings-main&menu=catalog`
 
 <br/>
 <br/>
 
-##Selecionar um produto
+## Selecionar um produto
+
 * O id do produto deve ser passado no parâmetro product-id
 
 
@@ -95,16 +106,19 @@ crmUf e name para inserir os dados do doutor
 <br/>
 <br/>
 
-##Abrir um treinamento a partir do id
+## Abrir um treinamento a partir do id
+
 * O id do treinamento deve ser passado no parâmetro presentation-id
 
 `tabmedia://?presentation-id=47536`
 <br/>
 <br/>
 
-#Avaliações / Pesquisas
+# Avaliações / Pesquisas
+
 <br/>
-##Abrir uma avaliação ou pesquisa a partir do id
+
+## Abrir uma avaliação ou pesquisa a partir do id
 * O id da avaliação / pesquisa deve ser passado no parâmetro evaluation-id
 * Só funciona a partir de uma apresentação
 
