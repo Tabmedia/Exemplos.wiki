@@ -11,6 +11,7 @@
 <a href="intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;end">Abrir Tabmedia</a>
 ```
 <br/>
+
 ## Parâmetro:
 
 Os parâmetros são passados após o package, ou seja, seguindo o exemplo anterior o item “launchedFromChrome” é um parametro com valor true.
@@ -30,7 +31,7 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 * Short => s
 <br/><br/>
 
-#Apresentações
+# Apresentações
 
 <br/>
 
@@ -60,6 +61,7 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.products=12,1,567,34;end`
 
 <br/><br/>
+
 ## Abrir uma apresentação a partir do id
 * Funciona somente se o modo catálogo estiver habilitado
 * O id da apresentação deve ser passado no extra  presentationId 
@@ -72,9 +74,11 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 # Catálogo de produtos 
 
 <br/>
+
 ## Abrir catálogo de produtos
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=presentationsCatalog;end`
 <br/><br/>
+
 ## Selecionar um produto e um menu
 * O id do produto deve ser passado no parâmetro productId do tipo String
 * O menu deve ser passado no parâmetro menu do tipo String 
@@ -93,6 +97,7 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 # Treinamentos
 
 <br/>
+
 ## Abrir módulo de treinamento
 
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=trainingCatalog;end`
@@ -105,6 +110,7 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=trainingCatalog;S.productId=123;end`
 
 <br/><br/>
+
 ## Abrir um treinamento a partir do id
 * O id do treinamento deve ser passado no parâmetro presentationId do tipo String
  
@@ -116,6 +122,7 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 # Avaliações / Pesquisas
 
 <br/>
+
 ## Abrir uma avaliação / pesquisa a partir do id
 * O id da avaliação ou pesquisa deve ser passada no parâmetro evaluationId do tipo String
 
