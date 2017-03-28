@@ -1,9 +1,9 @@
-##Requisitos:  
+## Requisitos:  
 * Google Chrome Android
 * Tabmedia v3.6.0+
 <br/>
 
-##Link base utlilizado
+## Link base utlilizado
 
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;end`
 
@@ -11,13 +11,13 @@
 <a href="intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;end">Abrir Tabmedia</a>
 ```
 <br/>
-##Parâmetro:
+## Parâmetro:
 
 Os parâmetros são passados após o package, ou seja, seguindo o exemplo anterior o item “launchedFromChrome” é um parametro com valor true.
 
 Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no caso o launchedFromChrome é do tipo B que é boolean. 
 
-##Tipos de parâmetros:
+## Tipos de parâmetros:
 
 * String => S
 * Boolean => B
@@ -34,7 +34,7 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 
 <br/>
 
-##Iniciar uma apresentação no modo grade
+## Iniciar uma apresentação no modo grade
 * A especialidade deve ser passada no parâmetro specialityName do tipo String
 
 
@@ -42,7 +42,7 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 <br/><br/>
 	
 
-##Iniciar uma apresentação no modo grade fornecendo os dados de um doutor (mais utilizada pelos sistemas de visitação) 
+## Iniciar uma apresentação no modo grade fornecendo os dados de um doutor (mais utilizada pelos sistemas de visitação) 
 
 * A especialidade deve ser passada no parâmetro specialityName do tipo String
 * Crm deve ser passado no parâmetro crm do tipo String
@@ -54,13 +54,13 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 <br/><br/>
 
 
-##Iniciar uma apresentação a partir dos códigos dos produtos (mais utilizada pelos sistemas de visitação)
+## Iniciar uma apresentação a partir dos códigos dos produtos (mais utilizada pelos sistemas de visitação)
 * Os códigos dos produtos devem ser passados no parâmetro products separados por “,” , é do tipo String
 	
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.products=12,1,567,34;end`
 
 <br/><br/>
-##Abrir uma apresentação a partir do id
+## Abrir uma apresentação a partir do id
 * Funciona somente se o modo catálogo estiver habilitado
 * O id da apresentação deve ser passado no extra  presentationId 
 
@@ -69,13 +69,13 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 
 <br/><br/>
 
-#Catálogo de produtos 
+# Catálogo de produtos 
 
 <br/>
-##Abrir catálogo de produtos
+## Abrir catálogo de produtos
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=presentationsCatalog;end`
 <br/><br/>
-##Selecionar um produto e um menu
+## Selecionar um produto e um menu
 * O id do produto deve ser passado no parâmetro productId do tipo String
 * O menu deve ser passado no parâmetro menu do tipo String 
 * Menu VA = va
@@ -85,27 +85,27 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 <br/><br/>
 
 
-#Abrir menu de apresentações customizadas
+# Abrir menu de apresentações customizadas
 
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=presentationsCustom;end`
 <br/><br/>
 
-#Treinamentos
+# Treinamentos
 
 <br/>
-##Abrir módulo de treinamento
+## Abrir módulo de treinamento
 
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=trainingCatalog;end`
 <br/><br/>
 
-##Selecionar um produto
+## Selecionar um produto
 * O id do produto deve ser passado no parâmetro productId do tipo String
 
  
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.page=trainingCatalog;S.productId=123;end`
 
 <br/><br/>
-##Abrir um treinamento a partir do id
+## Abrir um treinamento a partir do id
 * O id do treinamento deve ser passado no parâmetro presentationId do tipo String
  
 	`intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.presentationId=123;end`
@@ -113,10 +113,10 @@ Os tipos dos parâmetros são definidos por uma letra antes do nome do mesmo, no
 
 <br/><br/>
 
-#Avaliações / Pesquisas
+# Avaliações / Pesquisas
 
 <br/>
-##Abrir uma avaliação / pesquisa a partir do id
+## Abrir uma avaliação / pesquisa a partir do id
 * O id da avaliação ou pesquisa deve ser passada no parâmetro evaluationId do tipo String
 
 `intent://#Intent;scheme=tabmedia;package=br.com.tabmedia;B.launchedFromChrome=true;S.evaluationId=123;end`
